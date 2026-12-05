@@ -1,8 +1,8 @@
 # Hi, I'm Diogo 👋
 
-📍 **Algarve, Portugal** | 🏨 **Hotel front office, builds the team's tools** | 🗣️ **PT · EN · ES**
+📍 **Algarve, Portugal** | 🛠️ **Tools for real people** | 🤖 **Builds with agents**
 
-I work reception at a resort and build the tools my team runs on every day: the gate bot, the morning briefing, lost & found, the ops portal. Phone-first, always up, free to run.
+I build small tools that real people use every day: a restaurant's table queue, a resort's lost & found, my own tip ledger. Games on the side.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -52,7 +52,7 @@ I work reception at a resort and build the tools my team runs on every day: the 
 
 ## What I'm Doing
 
-- **Building the Ops Hub** - moving the team's tools off a flaky front-office PC onto static hosting + Supabase, so they never go down
+- **Building the Ops Hub** - moving my tools off a flaky front-office PC onto static hosting + Supabase, so they never go down
 - **Running the bot fleet** - gate, arrivals, briefing and mailer bots, kept alive by their own watchdog
 - **Building with agents** - Claude Code does the typing, I do the deciding
 - **On the side** - rebuilding my hometown as a game
