@@ -27,16 +27,25 @@ I build small tools for real people: the restaurant down the street, my own tips
 
 - 🌴 **[VILA](https://github.com/DiogoSalvador09/vilagta)** - Three.js open world: driving, bikes, police, day/night, ~1,700 buildings rebuilt from photos
 - 🛡️ **MONO** - full UI replacement addon for WoW (frames, bars, chat, minimap, windows)
+- 📦 **Carry It Home** - Roblox co-op game: grab the crate, get it home together
 
 ### Tools for Real People
 
 - 💶 **[Gorjetas](https://github.com/DiogoSalvador09/gorjetas)** - count tips like you count cash
 - 🍽️ **[Cruzeiro Mesas](https://github.com/DiogoSalvador09/cruzeiro-mesas)** - who's waiting, how many, which table (PWA + Firebase)
+- 🤖 **ChatGPP** - Discord bot for my friend group: reminders, polls, sessions, a daily quote
+- 🏍️ **Bike Finder** - watches OLX and only pings when a bike is 20%+ under market price
 
-### Browser Extensions
+### History & Places
 
-- 🌍 **X Country Filter** - hide X posts by the author's country
-- 📈 **Axiom Paper** - paper trading on top of axiom.trade
+- 🏛️ **VRSA Museum** - online museum of my town: 5,800+ open-licence photos mapped to 380 places
+- 🧵 **25 de Abril Files** - red-string case board on the lead-up to the 1974 revolution, every claim sourced
+- 🌦️ **IPMA Redesign** - modern skin for Portugal's weather service, on live IPMA data
+
+### Thinking & Math
+
+- ⚖️ **Disputatio** - debate trainer for classical philosophy arguments, with objections and a playbook
+- 🧮 **Lean Conjectures** - hunting open OEIS conjectures with AI + Lean; disproved A108864 (Lean-verified)
 
 ## GitHub Activity
 
