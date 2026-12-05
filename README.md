@@ -42,7 +42,7 @@ I build small tools that real people use every day: a restaurant's table queue, 
 - **Planning apps for Portugal** - small pt-PT apps, grown through faceless pages
 - **Building with agents** - Claude Code does the typing, I do the deciding
 - **Breaking math conjectures with AI + Lean** - found counterexamples to two open OEIS conjectures (A108864, A105720)
-- **On the side: games** - VILA, my hometown as a GTA game, built 50/50 with a friend (~1,700 buildings matched to photos so far), and Carry It Home, a co-op Roblox game
+- **On the side: games** - VILA, my hometown as a GTA game, built 50/50 with a friend (~1,700 buildings matched to photos so far)
 
 ## Connect
 
