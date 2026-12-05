@@ -44,7 +44,6 @@ I build small tools that real people use every day: a restaurant's table queue, 
 ## How I Build
 
 - **For real people** - built around how the place actually works: the real table map, the real shift sheet
-- **Tactile** - logging something should feel good, like tapping a real €20 note
 - **Always up** - if the source machine dies, you see labelled old data, never a dead page
 - **Zero cost** - GitHub Pages and free tiers, paid only when it clearly earns it
 
