@@ -32,6 +32,7 @@ I build small tools for real people: the restaurant down the street, my own tips
 
 - 💶 **[Gorjetas](https://github.com/DiogoSalvador09/gorjetas)** - count tips like you count cash
 - 🍽️ **[Cruzeiro Mesas](https://github.com/DiogoSalvador09/cruzeiro-mesas)** - who's waiting, how many, which table (PWA + Firebase)
+- 🧳 **[Lost & Found](https://diogosalvador09.github.io/verdelago-lostfound/)** - public lost & found catalogue for Verdelago Resort, read-only
 - 🏍️ **Bike Finder** - watches OLX and only pings when a bike is 20%+ under market price
 
 ## GitHub Activity
