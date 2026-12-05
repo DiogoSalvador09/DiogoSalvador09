@@ -36,10 +36,6 @@ I build small tools for real people: the restaurant down the street, my own tips
 - 🧳 **[Lost & Found](https://diogosalvador09.github.io/verdelago-lostfound/)** - public lost & found catalogue for Verdelago Resort, read-only
 - 🏍️ **Bike Finder** - watches OLX and only pings when a bike is 20%+ under market price
 
-## GitHub Activity
-
-![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=DiogoSalvador09&hide_border=true)
-
 ## What I'm Doing
 
 - **Building with agents** - Claude Code does the typing, I do the deciding
@@ -49,9 +45,3 @@ I build small tools for real people: the restaurant down the street, my own tips
 ## Connect
 
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DiogoSalvador09)
-
----
-
-### Philosophy
-
-"Ship beats perfect." Build it for one real person first.
