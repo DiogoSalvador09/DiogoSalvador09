@@ -2,7 +2,7 @@
 
 📍 **Algarve, Portugal** | 🛠️ **Tools for real people** | 🤖 **Builds with agents**
 
-I build small tools that real people use every day: a restaurant's table queue, a resort's lost & found, my own tip counter. Games on the side.
+I build small tools that real people use every day: a restaurant's table queue, a resort's lost & found, my own tip ledger. Games on the side.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -17,18 +17,18 @@ I build small tools that real people use every day: a restaurant's table queue, 
 
 ## Start Here
 
-- 🍽️ **[Cruzeiro Mesas](https://diogosalvador09.github.io/cruzeiro-mesas/)** - table + queue tracker for a restaurant in Monte Gordo
-- 🧳 **[Lost & Found](https://diogosalvador09.github.io/verdelago-lostfound/)** - public lost & found catalogue for Verdelago Resort
-- 💶 **[Gorjetas](https://diogosalvador09.github.io/gorjetas/)** - tip counter PWA with real euro notes and shift analytics
+- 🍽️ **[O Cruzeiro Table Queue](https://diogosalvador09.github.io/cruzeiro-mesas/)** - table + queue tracker for a restaurant in Monte Gordo
+- 🧳 **[Verdelago Lost & Found](https://diogosalvador09.github.io/verdelago-lostfound/)** - lost & found system for a resort: log it, tag it, give it back
+- 💶 **[Tip Ledger](https://diogosalvador09.github.io/gorjetas/)** - tip counter PWA with real euro notes and shift analytics
 - 🌴 **[VILA](https://diogosalvador09.github.io/vilagta/)** - GTA-style game on the real map of Vila Real de Santo António, in the browser
 
 ## Current Projects
 
 ### Tools for Real People
 
-- 🍽️ **[Cruzeiro Mesas](https://github.com/DiogoSalvador09/cruzeiro-mesas)** - who's waiting, how many, which table (PWA + Firebase)
-- 🧳 **[Lost & Found](https://diogosalvador09.github.io/verdelago-lostfound/)** - public lost & found catalogue for Verdelago Resort, read-only
-- 💶 **[Gorjetas](https://github.com/DiogoSalvador09/gorjetas)** - count tips like you count cash
+- 🍽️ **[O Cruzeiro Table Queue](https://github.com/DiogoSalvador09/cruzeiro-mesas)** - who's waiting, how many, which table (PWA + Firebase)
+- 🧳 **[Verdelago Lost & Found](https://diogosalvador09.github.io/verdelago-lostfound/)** - housekeeping logs found items, reception returns them (Supabase, staff login)
+- 💶 **[Tip Ledger](https://github.com/DiogoSalvador09/gorjetas)** - count tips like you count cash
 - 🏍️ **Bike Finder** - watches OLX and only pings when a bike is 20%+ under market price
 
 ### Games
