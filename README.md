@@ -38,9 +38,11 @@ I build small tools for real people: the restaurant down the street, my own tips
 
 ## What I'm Doing
 
+- **Rebuilding my hometown as a GTA game** - VILA, built 50/50 with a friend: real streets, LiDAR heights, ~1,700 buildings matched to photos so far. Now chasing GTA V feel on the bikes
+- **Making Roblox games** - Carry It Home, a co-op crate game with every model made in Blender, is almost out
+- **Breaking math conjectures with AI + Lean** - found counterexamples to two open OEIS conjectures (A108864, A105720)
+- **Planning apps for Portugal** - small pt-PT apps, grown through faceless pages
 - **Building with agents** - Claude Code does the typing, I do the deciding
-- **Shipping for people I know** - if a friend has the problem, it gets built
-- **Rebuilding my town** - one building at a time, from my own photos
 
 ## Connect
 
