@@ -20,6 +20,7 @@ I build small tools for real people: the restaurant down the street, my own tips
 - 🌴 **[VILA](https://diogosalvador09.github.io/vilagta/)** - GTA-style game on the real map of Vila Real de Santo António, in the browser
 - 💶 **[Gorjetas](https://diogosalvador09.github.io/gorjetas/)** - tip counter PWA with real euro notes and shift analytics
 - 🍽️ **[Cruzeiro Mesas](https://diogosalvador09.github.io/cruzeiro-mesas/)** - table + queue tracker for a restaurant in Monte Gordo
+- 🧳 **[Lost & Found](https://diogosalvador09.github.io/verdelago-lostfound/)** - public lost & found catalogue for Verdelago Resort
 
 ## Current Projects
 
