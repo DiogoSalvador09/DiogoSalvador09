@@ -20,7 +20,6 @@ I build small tools that real people use every day: a restaurant's table queue, 
 
 - 🚧 **[Gate Desk](https://github.com/DiogoSalvador09/gate-desk-bot)** - WhatsApp bot that runs the resort's front gate: guest cars, plate lookups, tickets
 - 🧳 **[Verdelago Lost & Found](https://diogosalvador09.github.io/verdelago-lostfound/)** - housekeeping logs it, reception gives it back
-- 🏨 **[Ops Portal](https://github.com/DiogoSalvador09/hotel-ops-portal)** - one login for the whole front-office operation
 - 🍽️ **[O Cruzeiro Table Queue](https://diogosalvador09.github.io/cruzeiro-mesas/)** - two-tap table + queue tracker for a restaurant in Monte Gordo
 
 ## Current Projects
@@ -30,7 +29,6 @@ I build small tools that real people use every day: a restaurant's table queue, 
 - 🚧 **[Gate Desk](https://github.com/DiogoSalvador09/gate-desk-bot)** - register guest cars by text, owner arrival alerts with the gate camera photo
 - ☀️ **[Morning Briefing](https://github.com/DiogoSalvador09/morning-briefing-bot)** - the team's daily briefing and the restaurant's breakfast list, built from PMS reports
 - ✉️ **[Pre-Arrival Mailer](https://github.com/DiogoSalvador09/pre-arrival-mailer)** - personalised EN/PT pre-check-in emails, sent on their own
-- 🏨 **[Ops Portal](https://github.com/DiogoSalvador09/hotel-ops-portal)** - gate, housekeeping, lost & found and fleet status behind one login
 - 🛟 **[Always-Up Fleet](https://github.com/DiogoSalvador09/always-up-bots)** - heartbeats, a watchdog and catch-up runs on a PC that crashes daily
 - 🧳 **[Verdelago Lost & Found](https://github.com/DiogoSalvador09/verdelago-lostfound)** - PWA + Supabase, staff login, row-level security
 
